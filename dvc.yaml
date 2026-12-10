@@ -1,0 +1,17 @@
+stages:
+  prepare:
+    cmd: python src/data/generate_dataset.py
+    deps:
+      - src/data/generate_dataset.py
+    outs:
+      - data/raw/creditcard.csv
+  train:
+    cmd: python src/models/train.py
+    deps:
+      - src/models/train.py
+      - src/data/preprocessing.py
+      - data/raw/creditcard.csv
+      - params.yaml
+    outs:
+      - models/model.joblib
+      - models/metrics.json

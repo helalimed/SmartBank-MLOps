@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+.env
+models/*.joblib
+mlruns/
+mlartifacts/
+data/raw/creditcard.csv
+data/processed/
+reports/*.html
+reports/*.json
