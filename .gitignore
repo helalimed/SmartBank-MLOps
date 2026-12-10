@@ -12,5 +12,6 @@ mlruns/
 mlartifacts/
 data/raw/creditcard.csv
 data/processed/
+data/predictions.db
 reports/*.html
 reports/*.json
